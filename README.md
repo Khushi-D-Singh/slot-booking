@@ -1,7 +1,7 @@
 1. npm install
-2. .env file banao with DATABASE_URL, NEXTAUTH_SECRET, NEXTAUTH_URL
+2. .env file with DATABASE_URL, NEXTAUTH_SECRET, NEXTAUTH_URL
 3. npx prisma migrate dev
-4. node prisma/seed.js (optional test user banane ke liye)
+4. node prisma/seed.js (Its optional just to make test user )
 5. npm run dev
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
